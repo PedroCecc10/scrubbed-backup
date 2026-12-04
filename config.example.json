@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {"path": "~/work", "as": "work"},
+    {"path": "~/notes", "as": "notes"},
+    {"path": "~/.config/myshell/aliases.sh", "as": "dotfiles/aliases.sh"}
+  ],
+  "mirror": "~/.local/share/scrubbed-backup/mirror",
+  "branch": "main",
+  "skip_dir_names": [".git", "node_modules", "__pycache__", ".venv", "venv", ".cache", ".next"],
+  "skip_paths": ["work/exports", "work/clients/raw-data", "notes/private"],
+  "skip_extensions": [".csv", ".tsv", ".xlsx", ".xls", ".sqlite", ".db", ".zip", ".gz", ".mp4", ".mov", ".mp3"],
+  "max_file_bytes": 10000000,
+  "max_emails_per_file": 10,
+  "allowed_email_domains": ["example.com"]
+}

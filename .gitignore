@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Your real config names your folders: keep it out of the repo.
+config.json
+*.log
